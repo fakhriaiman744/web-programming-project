@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Income Tax Calculator | Muhammad Aiman Fakhri</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<nav>
+    <div class="wrap">
+    <a href="Main.html">Home</a>
+    <a href="PersonalInfo.html">Personal Info</a>
+    <a href="CV.html">CV</a>
+    <a href="Tools.html" class="active">Tools</a>
+    </div>
+</nav>
+
+  <header class="pagehead wrap">
+    <p class="eyebrow">Tool 03</p>
+    <h1>Income Tax Calculator</h1>
+    <p class="lead">
+      Malaysian resident individual tax.
+    </p>
+  </header>
+
+  <main class="wrap">
+
+    <section class="device">
+      <div class="devhead">
+        <h2>Income Tax</h2>
+        <span class="model">TAX-03</span>
+      </div>
+
+      <div class="devbody">
+
+        <div class="screen">
+          <p class="screenlabel">Tax Calculation</p>
+          <p class="readout" id="taxResult">RM 0.00</p>
+          <p class="subreadout" id="taxSummary">Enter your annual chargeable income</p>
+        </div>
+
+        <div class="field">
+          <label for="income">Annual chargeable income (RM)</label>
+          <input type="number" id="income" step="any" placeholder="example: 55000">
+        </div>
+
+        <div class="btnrow">
+          <button type="button" class="btn" onclick="calculateTax()">Calculate tax</button>
+          <button type="button" class="btn btn-outline" onclick="clearTax()">Clear</button>
+        </div>
+
+        <div id="taxBreakdown" style="margin-top:20px;"></div>
+
+      </div>
+    </section>
+
+    <section class="card" style="max-width:560px; margin-top:22px;">
+      <p class="eyebrow">Reference</p>
+      <h3>Individual tax rates</h3>
+      <table class="data">
+        <tr><th>0 &ndash; 5,000</th><td>0%</td></tr>
+        <tr><th>5,001 &ndash; 20,000</th><td>1%</td></tr>
+        <tr><th>20,001 &ndash; 35,000</th><td>3%</td></tr>
+        <tr><th>35,001 &ndash; 50,000</th><td>6%</td></tr>
+        <tr><th>50,001 &ndash; 70,000</th><td>11%</td></tr>
+        <tr><th>70,001 &ndash; 100,000</th><td>19%</td></tr>
+        <tr><th>100,001 &ndash; 400,000</th><td>25%</td></tr>
+        <tr><th>400,001 &ndash; 600,000</th><td>26%</td></tr>
+        <tr><th>600,001 &ndash; 2,000,000</th><td>28%</td></tr>
+        <tr><th>Above 2,000,000</th><td>30%</td></tr>
+      </table>
+    </section>
+
+    <div class="btnrow" style="margin-top:28px;">
+      <a href="Tools.html" class="btn btn-outline">&larr; Back to Tools</a>
+      <a href="Main.html" class="btn btn-outline">Home</a>
+    </div>
+
+  </main>
+
+  <script src="js/incometax.js"></script>
+ 
+</body>
+</html>

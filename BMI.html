@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Checker | Muhammad Aiman Fakhri</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<nav>
+    <div class="wrap">
+    <a href="Main.html">Home</a>
+    <a href="PersonalInfo.html">Personal Info</a>
+    <a href="CV.html">CV</a>
+    <a href="Tools.html" class="active">Tools</a>
+    </div>
+</nav>
+
+    <header class="pagehead wrap">
+    <p class="eyebrow">Tool 02</p>
+    <h1>BMI Checker</h1>
+    <p class="lead">
+      Body Mass Index is weight divided by height.
+    </p>
+  </header>
+
+  <main class="wrap">
+
+    <section class="device">
+      <div class="devhead">
+        <h2>BMI Checker</h2>
+        <span class="model">BMI-02</span>
+      </div>
+
+      <div class="devbody">
+
+        <div class="screen">
+          <p class="screenlabel">Body Mass Index</p>
+          <p class="readout" id="bmiResult">--</p>
+          <p class="subreadout" id="bmiCategory">Enter your weight and height</p>
+        </div>
+
+        <div class="field">
+          <label for="weight">Weight (kilograms)</label>
+          <input type="number" id="weight" step="any" placeholder="example: 58">
+        </div>
+
+        <div class="field">
+          <label for="height">Height (centimetres)</label>
+          <input type="number" id="height" step="any" placeholder="example: 165">
+        </div>
+
+        <div class="btnrow">
+          <button type="button" class="btn" onclick="checkBMI()">Calculate BMI</button>
+          <button type="button" class="btn btn-outline" onclick="clearBMI()">Clear</button>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="card" style="max-width:560px; margin-top:22px;">
+      <p class="eyebrow">Reference</p>
+      <h3>BMI categories (WHO)</h3>
+      <table class="data">
+        <tr><th>Underweight</th><td>Below 18.5</td></tr>
+        <tr><th>Normal weight</th><td>18.5 &ndash; 24.9</td></tr>
+        <tr><th>Overweight</th><td>25.0 &ndash; 29.9</td></tr>
+        <tr><th>Obese</th><td>30.0 and above</td></tr>
+      </table>
+    </section>
+
+    <div class="btnrow" style="margin-top:28px;">
+      <a href="Tools.html" class="btn btn-outline">&larr; Back to Tools</a>
+      <a href="Main.html" class="btn btn-outline">Home</a>
+    </div>
+
+  </main>
+
+  <script src="js/bmi.js"></script>
+ 
+</body>
+</html>
